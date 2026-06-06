@@ -1,0 +1,72 @@
+{
+  "text_accuracy": 1.0,
+  "multimodal_accuracy": 1.0,
+  "test_accuracy": 1.0,
+  "classification_report": {
+    "garbage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "roads": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 32.0
+    },
+    "water": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "drainage": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "streetlights": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "sanitation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    }
+  },
+  "categories": [
+    "garbage",
+    "roads",
+    "water",
+    "drainage",
+    "streetlights",
+    "sanitation"
+  ],
+  "departments": {
+    "garbage": "Solid Waste Management Department",
+    "roads": "Public Works Department",
+    "water": "Water Supply Department",
+    "drainage": "Drainage Department",
+    "streetlights": "Electrical Department",
+    "sanitation": "Health and Sanitation Department"
+  }
+}

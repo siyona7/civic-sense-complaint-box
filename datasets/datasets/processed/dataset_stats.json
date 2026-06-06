@@ -1,0 +1,15 @@
+{
+  "total_complaints": 1000,
+  "categories": 6,
+  "train_samples": 800,
+  "test_samples": 200,
+  "with_images": 680,
+  "category_distribution": {
+    "drainage": 182,
+    "water": 170,
+    "sanitation": 167,
+    "garbage": 166,
+    "roads": 162,
+    "streetlights": 153
+  }
+}

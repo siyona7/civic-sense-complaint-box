@@ -1,0 +1,201 @@
+id,text,category,department,urgency,location,date,has_image,image_path
+COMP_000433,No water facility in public toilet at Bus Stand,sanitation,Health and Sanitation Department,Critical,Bus Stand,2024-01-09,False,
+COMP_000384,Drainage blocked at Commercial Complex causing water logging,drainage,Drainage Department,Medium,Commercial Complex,2024-04-28,True,urban_images/drainage/drainage_004.jpg
+COMP_000170,Garbage not collected from Government Office for 8 days,garbage,Solid Waste Management Department,High,Government Office,2024-09-03,True,urban_images/garbage/garbage_004.jpg
+COMP_000173,Irregular garbage collection in Commercial Complex area,garbage,Solid Waste Management Department,Critical,Commercial Complex,2024-01-03,False,
+COMP_000270,No water facility in public toilet at Hospital Area,sanitation,Health and Sanitation Department,Medium,Hospital Area,2024-02-21,True,urban_images/sanitation/sanitation_007.jpg
+COMP_000985,Overflowing drain near Bus Stand spreading bad smell,drainage,Drainage Department,Medium,Bus Stand,2024-08-23,True,urban_images/drainage/drainage_003.jpg
+COMP_000606,Public toilet at Residential Area not cleaned for 3 days,sanitation,Health and Sanitation Department,High,Residential Area,2024-06-03,True,urban_images/sanitation/sanitation_006.jpg
+COMP_000335,Flickering street light at School Zone causing disturbance,streetlights,Electrical Department,Medium,School Zone,2024-01-01,False,
+COMP_000998,No water facility in public toilet at Bus Stand,sanitation,Health and Sanitation Department,Low,Bus Stand,2024-08-28,True,urban_images/sanitation/sanitation_009.jpg
+COMP_000807,Contaminated water supply in Residential Area area,water,Water Supply Department,Low,Residential Area,2024-10-13,False,
+COMP_000975,Water logging on State Highway 12 due to blocked drainage at Residential Area,drainage,Drainage Department,High,Residential Area,2024-04-03,True,urban_images/drainage/drainage_004.jpg
+COMP_000071,Road completely damaged at Residential Area needs urgent repair,roads,Public Works Department,High,Residential Area,2024-09-23,True,urban_images/roads/roads_010.jpg
+COMP_000756,Overflowing drain near Government Office spreading bad smell,drainage,Drainage Department,High,Government Office,2024-01-19,True,urban_images/drainage/drainage_003.jpg
+COMP_000585,Public toilet at Hospital Area not cleaned for 2 days,sanitation,Health and Sanitation Department,Low,Hospital Area,2024-03-05,True,urban_images/sanitation/sanitation_002.jpg
+COMP_000295,Storm water drain clogged at Main Market,drainage,Drainage Department,Low,Main Market,2024-07-16,True,urban_images/drainage/drainage_010.jpg
+COMP_000442,Street light pole damaged at Government Office needs replacement,streetlights,Electrical Department,High,Government Office,2024-01-02,True,urban_images/streetlights/streetlights_001.jpg
+COMP_000023,Overflowing garbage bins at Main Market causing health issues,garbage,Solid Waste Management Department,Critical,Main Market,2024-03-21,False,
+COMP_000666,No water supply in Main Market for 14 hours,water,Water Supply Department,Low,Main Market,2024-02-17,False,
+COMP_000967,Road completely damaged at City Center needs urgent repair,roads,Public Works Department,High,City Center,2024-09-16,False,
+COMP_000910,Storm water drain clogged at Residential Area,drainage,Drainage Department,Critical,Residential Area,2024-11-17,True,urban_images/drainage/drainage_008.jpg
+COMP_000845,No water supply in Main Market for 24 hours,water,Water Supply Department,Low,Main Market,2024-05-05,True,urban_images/water/water_007.jpg
+COMP_000868,Unmarked speed breaker on Hospital Road near Residential Area,roads,Public Works Department,Low,Residential Area,2024-01-18,True,urban_images/roads/roads_004.jpg
+COMP_000151,Contaminated water supply in Park area,water,Water Supply Department,Low,Park,2024-10-25,True,urban_images/water/water_009.jpg
+COMP_000219,Street light pole damaged at Commercial Complex needs replacement,streetlights,Electrical Department,Low,Commercial Complex,2024-02-05,True,urban_images/streetlights/streetlights_002.jpg
+COMP_000519,Drainage blocked at Main Market causing water logging,drainage,Drainage Department,Low,Main Market,2024-02-24,True,urban_images/drainage/drainage_006.jpg
+COMP_000159,Road completely damaged at Government Office needs urgent repair,roads,Public Works Department,Medium,Government Office,2024-11-14,True,urban_images/roads/roads_007.jpg
+COMP_000776,Multiple potholes on NH-48 between Government Office,roads,Public Works Department,Medium,Government Office,2024-05-20,False,
+COMP_000441,Multiple potholes on Hospital Road between Commercial Complex,roads,Public Works Department,Low,Commercial Complex,2024-04-13,True,urban_images/roads/roads_008.jpg
+COMP_000114,New street light required at Railway Station due to darkness,streetlights,Electrical Department,High,Railway Station,2024-05-02,True,urban_images/streetlights/streetlights_008.jpg
+COMP_000234,Storm water drain clogged at Main Market,drainage,Drainage Department,Medium,Main Market,2024-08-24,False,
+COMP_000850,Street cleaning required at Railway Station due to garbage pile-up,garbage,Solid Waste Management Department,Medium,Railway Station,2024-12-20,False,
+COMP_000895,Multiple potholes on NH-48 between School Zone,roads,Public Works Department,Critical,School Zone,2024-07-05,True,urban_images/roads/roads_007.jpg
+COMP_000016,Storm water drain clogged at Main Market,drainage,Drainage Department,Critical,Main Market,2024-07-06,True,urban_images/drainage/drainage_007.jpg
+COMP_000738,Street light not working at Commercial Complex for 2 days,streetlights,Electrical Department,High,Commercial Complex,2024-11-11,True,urban_images/streetlights/streetlights_002.jpg
+COMP_000428,Storm water drain clogged at Government Office,drainage,Drainage Department,High,Government Office,2024-06-12,True,urban_images/drainage/drainage_003.jpg
+COMP_000324,New street light required at Main Market due to darkness,streetlights,Electrical Department,High,Main Market,2024-01-03,True,urban_images/streetlights/streetlights_008.jpg
+COMP_000281,Multiple potholes on State Highway 12 between Park,roads,Public Works Department,Critical,Park,2024-08-17,True,urban_images/roads/roads_008.jpg
+COMP_000655,Garbage not collected from Hospital Area for 15 days,garbage,Solid Waste Management Department,Low,Hospital Area,2024-12-21,True,urban_images/garbage/garbage_005.jpg
+COMP_000490,Waste accumulation near Commercial Complex needs immediate attention,garbage,Solid Waste Management Department,Low,Commercial Complex,2024-10-26,True,urban_images/garbage/garbage_007.jpg
+COMP_000616,Drainage chamber damaged at Hospital Area needs repair,drainage,Drainage Department,Medium,Hospital Area,2024-11-18,True,urban_images/drainage/drainage_002.jpg
+COMP_000126,Sanitation workers not attending to Residential Area area,sanitation,Health and Sanitation Department,High,Residential Area,2024-04-16,True,urban_images/sanitation/sanitation_006.jpg
+COMP_000640,Overflowing garbage bins at Bus Stand causing health issues,garbage,Solid Waste Management Department,Critical,Bus Stand,2024-08-26,False,
+COMP_000087,Overflowing drain near City Center spreading bad smell,drainage,Drainage Department,High,City Center,2024-11-17,True,urban_images/drainage/drainage_002.jpg
+COMP_000537,No water facility in public toilet at Park,sanitation,Health and Sanitation Department,Critical,Park,2024-08-23,True,urban_images/sanitation/sanitation_003.jpg
+COMP_000833,Irregular garbage collection in Bus Stand area,garbage,Solid Waste Management Department,High,Bus Stand,2024-03-04,True,urban_images/garbage/garbage_006.jpg
+COMP_000430,Multiple potholes on State Highway 12 between Main Market,roads,Public Works Department,Critical,Main Market,2024-12-25,True,urban_images/roads/roads_004.jpg
+COMP_000042,Contaminated water supply in Residential Area area,water,Water Supply Department,High,Residential Area,2024-01-21,True,urban_images/water/water_008.jpg
+COMP_000946,No water facility in public toilet at City Center,sanitation,Health and Sanitation Department,High,City Center,2024-08-03,True,urban_images/sanitation/sanitation_001.jpg
+COMP_000022,New street light required at Main Market due to darkness,streetlights,Electrical Department,Medium,Main Market,2024-02-21,True,urban_images/streetlights/streetlights_003.jpg
+COMP_000665,Street cleaning required at School Zone due to garbage pile-up,garbage,Solid Waste Management Department,Critical,School Zone,2024-03-23,True,urban_images/garbage/garbage_009.jpg
+COMP_000961,Drainage chamber damaged at City Center needs repair,drainage,Drainage Department,Medium,City Center,2024-06-04,True,urban_images/drainage/drainage_002.jpg
+COMP_000635,Public toilet at Railway Station not cleaned for 3 days,sanitation,Health and Sanitation Department,Low,Railway Station,2024-01-20,True,urban_images/sanitation/sanitation_003.jpg
+COMP_000839,Street light not working at City Center for 13 days,streetlights,Electrical Department,Low,City Center,2024-11-06,True,urban_images/streetlights/streetlights_005.jpg
+COMP_000406,Multiple potholes on College Road between Main Market,roads,Public Works Department,Medium,Main Market,2024-02-16,True,urban_images/roads/roads_006.jpg
+COMP_000698,Irregular garbage collection in Bus Stand area,garbage,Solid Waste Management Department,Medium,Bus Stand,2024-02-20,True,urban_images/garbage/garbage_005.jpg
+COMP_000091,Unmarked speed breaker on Hospital Road near Commercial Complex,roads,Public Works Department,High,Commercial Complex,2024-06-07,True,urban_images/roads/roads_001.jpg
+COMP_000793,Garbage scattered around public toilet at Residential Area,sanitation,Health and Sanitation Department,Low,Residential Area,2024-03-01,True,urban_images/sanitation/sanitation_004.jpg
+COMP_000128,Contaminated water supply in Residential Area area,water,Water Supply Department,Low,Residential Area,2024-12-09,False,
+COMP_000112,No water facility in public toilet at Bus Stand,sanitation,Health and Sanitation Department,Critical,Bus Stand,2024-08-08,True,urban_images/sanitation/sanitation_007.jpg
+COMP_000217,Multiple potholes on Station Road between Commercial Complex,roads,Public Works Department,High,Commercial Complex,2024-03-20,False,
+COMP_000980,Unmarked speed breaker on Station Road near Park,roads,Public Works Department,Medium,Park,2024-08-03,True,urban_images/roads/roads_005.jpg
+COMP_000345,Street light not working at Railway Station for 6 days,streetlights,Electrical Department,Critical,Railway Station,2024-01-15,False,
+COMP_000881,Multiple street lights damaged on State Highway 12 near Main Market,streetlights,Electrical Department,High,Main Market,2024-02-05,True,urban_images/streetlights/streetlights_001.jpg
+COMP_000146,Street light pole damaged at School Zone needs replacement,streetlights,Electrical Department,Low,School Zone,2024-02-28,True,urban_images/streetlights/streetlights_003.jpg
+COMP_000327,New street light required at Residential Area due to darkness,streetlights,Electrical Department,Critical,Residential Area,2024-10-06,True,urban_images/streetlights/streetlights_002.jpg
+COMP_000995,Contaminated water supply in Bus Stand area,water,Water Supply Department,Low,Bus Stand,2024-11-27,False,
+COMP_000174,Public toilet at Park not cleaned for 6 days,sanitation,Health and Sanitation Department,Medium,Park,2024-06-20,True,urban_images/sanitation/sanitation_005.jpg
+COMP_000574,Garbage not collected from Park for 8 days,garbage,Solid Waste Management Department,High,Park,2024-06-19,False,
+COMP_000620,Sanitation workers not attending to Park area,sanitation,Health and Sanitation Department,Medium,Park,2024-07-02,False,
+COMP_000254,New street light required at School Zone due to darkness,streetlights,Electrical Department,Critical,School Zone,2024-02-12,True,urban_images/streetlights/streetlights_005.jpg
+COMP_000726,Street cleaning required at City Center due to garbage pile-up,garbage,Solid Waste Management Department,High,City Center,2024-04-18,True,urban_images/garbage/garbage_007.jpg
+COMP_000566,Storm water drain clogged at Railway Station,drainage,Drainage Department,Low,Railway Station,2024-08-11,False,
+COMP_000256,Street light pole damaged at Commercial Complex needs replacement,streetlights,Electrical Department,High,Commercial Complex,2024-03-22,False,
+COMP_000701,Water pipeline burst at Government Office flooding the area,water,Water Supply Department,Medium,Government Office,2024-09-05,True,urban_images/water/water_007.jpg
+COMP_000067,Overflowing sewage at Residential Area needs immediate cleaning,sanitation,Health and Sanitation Department,Low,Residential Area,2024-11-14,True,urban_images/sanitation/sanitation_008.jpg
+COMP_000681,Contaminated water supply in Railway Station area,water,Water Supply Department,Low,Railway Station,2024-04-05,False,
+COMP_000864,Public toilet at City Center not cleaned for 14 days,sanitation,Health and Sanitation Department,Medium,City Center,2024-09-25,True,urban_images/sanitation/sanitation_004.jpg
+COMP_000131,Drainage chamber damaged at Main Market needs repair,drainage,Drainage Department,Medium,Main Market,2024-01-01,False,
+COMP_000030,Flickering street light at Railway Station causing disturbance,streetlights,Electrical Department,High,Railway Station,2024-02-17,True,urban_images/streetlights/streetlights_008.jpg
+COMP_000706,Unmarked speed breaker on Hospital Road near Residential Area,roads,Public Works Department,Low,Residential Area,2024-01-11,True,urban_images/roads/roads_009.jpg
+COMP_000194,Overflowing sewage at Residential Area needs immediate cleaning,sanitation,Health and Sanitation Department,Medium,Residential Area,2024-08-03,True,urban_images/sanitation/sanitation_003.jpg
+COMP_000696,Unmarked speed breaker on Station Road near Residential Area,roads,Public Works Department,Critical,Residential Area,2024-11-26,True,urban_images/roads/roads_002.jpg
+COMP_000646,Street light pole damaged at Railway Station needs replacement,streetlights,Electrical Department,Medium,Railway Station,2024-12-18,False,
+COMP_000181,New street light required at City Center due to darkness,streetlights,Electrical Department,Low,City Center,2024-08-26,True,urban_images/streetlights/streetlights_008.jpg
+COMP_000122,No water supply in Hospital Area for 9 hours,water,Water Supply Department,Low,Hospital Area,2024-03-08,True,urban_images/water/water_010.jpg
+COMP_000692,Street cleaning required at Main Market due to garbage pile-up,garbage,Solid Waste Management Department,Low,Main Market,2024-06-14,False,
+COMP_000847,Multiple street lights damaged on College Road near City Center,streetlights,Electrical Department,High,City Center,2024-08-15,True,urban_images/streetlights/streetlights_004.jpg
+COMP_000515,Street light pole damaged at City Center needs replacement,streetlights,Electrical Department,Low,City Center,2024-08-10,True,urban_images/streetlights/streetlights_002.jpg
+COMP_000957,Contaminated water supply in Residential Area area,water,Water Supply Department,High,Residential Area,2024-09-14,True,urban_images/water/water_006.jpg
+COMP_000971,Sanitation workers not attending to Main Market area,sanitation,Health and Sanitation Department,Low,Main Market,2024-05-13,True,urban_images/sanitation/sanitation_010.jpg
+COMP_000628,Irregular garbage collection in School Zone area,garbage,Solid Waste Management Department,Medium,School Zone,2024-04-21,False,
+COMP_000160,Water leakage from main pipeline at Residential Area,water,Water Supply Department,High,Residential Area,2024-12-10,True,urban_images/water/water_007.jpg
+COMP_000941,Contaminated water supply in Residential Area area,water,Water Supply Department,High,Residential Area,2024-12-04,False,
+COMP_000078,No water facility in public toilet at City Center,sanitation,Health and Sanitation Department,Medium,City Center,2024-10-22,False,
+COMP_000349,Sanitation workers not attending to Bus Stand area,sanitation,Health and Sanitation Department,Medium,Bus Stand,2024-03-03,True,urban_images/sanitation/sanitation_001.jpg
+COMP_000812,Street light not working at Commercial Complex for 10 days,streetlights,Electrical Department,Low,Commercial Complex,2024-06-08,True,urban_images/streetlights/streetlights_010.jpg
+COMP_000130,Low water pressure in Bus Stand for past 12 days,water,Water Supply Department,Medium,Bus Stand,2024-08-13,True,urban_images/water/water_008.jpg
+COMP_000499,Flickering street light at Commercial Complex causing disturbance,streetlights,Electrical Department,Low,Commercial Complex,2024-07-10,True,urban_images/streetlights/streetlights_009.jpg
+COMP_000512,Waste accumulation near Main Market needs immediate attention,garbage,Solid Waste Management Department,High,Main Market,2024-09-14,False,
+COMP_000158,Irregular garbage collection in Park area,garbage,Solid Waste Management Department,Low,Park,2024-12-26,True,urban_images/garbage/garbage_005.jpg
+COMP_000072,Garbage scattered around public toilet at Park,sanitation,Health and Sanitation Department,Medium,Park,2024-07-01,False,
+COMP_000199,Overflowing sewage at City Center needs immediate cleaning,sanitation,Health and Sanitation Department,High,City Center,2024-04-10,True,urban_images/sanitation/sanitation_005.jpg
+COMP_000898,Irregular garbage collection in Bus Stand area,garbage,Solid Waste Management Department,Critical,Bus Stand,2024-06-25,False,
+COMP_000440,Water pipeline burst at City Center flooding the area,water,Water Supply Department,High,City Center,2024-09-26,True,urban_images/water/water_008.jpg
+COMP_000444,Water leakage from main pipeline at Residential Area,water,Water Supply Department,Medium,Residential Area,2024-08-05,True,urban_images/water/water_002.jpg
+COMP_000468,No water facility in public toilet at Hospital Area,sanitation,Health and Sanitation Department,Medium,Hospital Area,2024-11-06,True,urban_images/sanitation/sanitation_002.jpg
+COMP_000835,Water logging on NH-48 due to blocked drainage at Residential Area,drainage,Drainage Department,Medium,Residential Area,2024-07-16,False,
+COMP_000630,No water supply in Main Market for 14 hours,water,Water Supply Department,Critical,Main Market,2024-07-18,False,
+COMP_000231,Water pipeline burst at Bus Stand flooding the area,water,Water Supply Department,Medium,Bus Stand,2024-11-05,True,urban_images/water/water_007.jpg
+COMP_000445,Flickering street light at Bus Stand causing disturbance,streetlights,Electrical Department,Critical,Bus Stand,2024-04-23,True,urban_images/streetlights/streetlights_006.jpg
+COMP_000855,No water supply in Railway Station for 10 hours,water,Water Supply Department,Medium,Railway Station,2024-08-23,True,urban_images/water/water_010.jpg
+COMP_000136,Low water pressure in Main Market for past 12 days,water,Water Supply Department,Medium,Main Market,2024-10-28,False,
+COMP_000644,Unmarked speed breaker on Market Street near Government Office,roads,Public Works Department,Critical,Government Office,2024-10-01,False,
+COMP_000380,Unmarked speed breaker on State Highway 12 near Government Office,roads,Public Works Department,High,Government Office,2024-12-18,True,urban_images/roads/roads_006.jpg
+COMP_000119,Flickering street light at Main Market causing disturbance,streetlights,Electrical Department,Medium,Main Market,2024-06-14,True,urban_images/streetlights/streetlights_001.jpg
+COMP_000992,Irregular garbage collection in Park area,garbage,Solid Waste Management Department,High,Park,2024-01-02,True,urban_images/garbage/garbage_002.jpg
+COMP_000527,Overflowing drain near School Zone spreading bad smell,drainage,Drainage Department,Low,School Zone,2024-10-05,True,urban_images/drainage/drainage_007.jpg
+COMP_000148,Storm water drain clogged at Commercial Complex,drainage,Drainage Department,Low,Commercial Complex,2024-09-16,True,urban_images/drainage/drainage_009.jpg
+COMP_000632,Drainage blocked at Railway Station causing water logging,drainage,Drainage Department,Critical,Railway Station,2024-10-27,False,
+COMP_000337,Garbage not collected from Hospital Area for 7 days,garbage,Solid Waste Management Department,Low,Hospital Area,2024-05-16,True,urban_images/garbage/garbage_005.jpg
+COMP_000600,Drainage blocked at Park causing water logging,drainage,Drainage Department,Low,Park,2024-09-26,True,urban_images/drainage/drainage_003.jpg
+COMP_000548,Overflowing garbage bins at School Zone causing health issues,garbage,Solid Waste Management Department,Critical,School Zone,2024-08-17,False,
+COMP_000570,Street cleaning required at Main Market due to garbage pile-up,garbage,Solid Waste Management Department,Medium,Main Market,2024-10-12,True,urban_images/garbage/garbage_001.jpg
+COMP_000125,Low water pressure in Main Market for past 5 days,water,Water Supply Department,High,Main Market,2024-05-10,True,urban_images/water/water_005.jpg
+COMP_000733,No water supply in City Center for 21 hours,water,Water Supply Department,Medium,City Center,2024-03-06,True,urban_images/water/water_008.jpg
+COMP_000432,New street light required at Residential Area due to darkness,streetlights,Electrical Department,Medium,Residential Area,2024-02-05,True,urban_images/streetlights/streetlights_007.jpg
+COMP_000250,Irregular garbage collection in Hospital Area area,garbage,Solid Waste Management Department,High,Hospital Area,2024-11-06,True,urban_images/garbage/garbage_003.jpg
+COMP_000059,Sanitation workers not attending to Commercial Complex area,sanitation,Health and Sanitation Department,High,Commercial Complex,2024-02-04,True,urban_images/sanitation/sanitation_007.jpg
+COMP_000636,Drainage chamber damaged at Bus Stand needs repair,drainage,Drainage Department,Critical,Bus Stand,2024-05-02,True,urban_images/drainage/drainage_002.jpg
+COMP_000134,Flickering street light at Commercial Complex causing disturbance,streetlights,Electrical Department,Medium,Commercial Complex,2024-04-17,False,
+COMP_000613,Storm water drain clogged at Commercial Complex,drainage,Drainage Department,Critical,Commercial Complex,2024-05-03,True,urban_images/drainage/drainage_003.jpg
+COMP_000897,Road completely damaged at Railway Station needs urgent repair,roads,Public Works Department,Critical,Railway Station,2024-09-03,True,urban_images/roads/roads_007.jpg
+COMP_000700,Sanitation workers not attending to Park area,sanitation,Health and Sanitation Department,Critical,Park,2024-05-24,True,urban_images/sanitation/sanitation_006.jpg
+COMP_000587,Unmarked speed breaker on NH-48 near Railway Station,roads,Public Works Department,Critical,Railway Station,2024-09-26,True,urban_images/roads/roads_006.jpg
+COMP_000192,Public toilet at Main Market not cleaned for 9 days,sanitation,Health and Sanitation Department,Critical,Main Market,2024-01-25,True,urban_images/sanitation/sanitation_005.jpg
+COMP_000348,Unmarked speed breaker on Hospital Road near City Center,roads,Public Works Department,Medium,City Center,2024-08-21,True,urban_images/roads/roads_010.jpg
+COMP_000781,No water supply in Main Market for 28 hours,water,Water Supply Department,Critical,Main Market,2024-10-22,False,
+COMP_000590,Overflowing sewage at City Center needs immediate cleaning,sanitation,Health and Sanitation Department,Low,City Center,2024-01-14,False,
+COMP_000780,New street light required at Government Office due to darkness,streetlights,Electrical Department,Critical,Government Office,2024-12-02,True,urban_images/streetlights/streetlights_002.jpg
+COMP_000538,Irregular garbage collection in Hospital Area area,garbage,Solid Waste Management Department,Critical,Hospital Area,2024-11-10,False,
+COMP_000454,Waste accumulation near Residential Area needs immediate attention,garbage,Solid Waste Management Department,Critical,Residential Area,2024-12-10,True,urban_images/garbage/garbage_001.jpg
+COMP_000093,Overflowing garbage bins at Park causing health issues,garbage,Solid Waste Management Department,Medium,Park,2024-06-16,True,urban_images/garbage/garbage_008.jpg
+COMP_000710,Street cleaning required at Main Market due to garbage pile-up,garbage,Solid Waste Management Department,High,Main Market,2024-10-09,False,
+COMP_000267,Water pipeline burst at Residential Area flooding the area,water,Water Supply Department,High,Residential Area,2024-08-28,True,urban_images/water/water_003.jpg
+COMP_000691,Public toilet at Main Market not cleaned for 11 days,sanitation,Health and Sanitation Department,Low,Main Market,2024-06-25,True,urban_images/sanitation/sanitation_001.jpg
+COMP_000927,Drainage chamber damaged at City Center needs repair,drainage,Drainage Department,High,City Center,2024-03-28,True,urban_images/drainage/drainage_010.jpg
+COMP_000106,Multiple potholes on College Road between Bus Stand,roads,Public Works Department,Low,Bus Stand,2024-08-03,True,urban_images/roads/roads_004.jpg
+COMP_000796,Drainage chamber damaged at Hospital Area needs repair,drainage,Drainage Department,Critical,Hospital Area,2024-11-21,False,
+COMP_000294,Waste accumulation near Railway Station needs immediate attention,garbage,Solid Waste Management Department,Medium,Railway Station,2024-06-24,True,urban_images/garbage/garbage_003.jpg
+COMP_000265,Road completely damaged at Bus Stand needs urgent repair,roads,Public Works Department,Low,Bus Stand,2024-03-27,False,
+COMP_000385,Large pothole on MG Road near Railway Station causing accidents,roads,Public Works Department,Low,Railway Station,2024-11-23,True,urban_images/roads/roads_001.jpg
+COMP_000331,Overflowing drain near City Center spreading bad smell,drainage,Drainage Department,Critical,City Center,2024-01-02,True,urban_images/drainage/drainage_003.jpg
+COMP_000449,Water logging on State Highway 12 due to blocked drainage at Main Market,drainage,Drainage Department,Critical,Main Market,2024-06-04,False,
+COMP_000447,Road surface eroded at Residential Area due to rain,roads,Public Works Department,Low,Residential Area,2024-11-04,True,urban_images/roads/roads_006.jpg
+COMP_000037,Flickering street light at Hospital Area causing disturbance,streetlights,Electrical Department,Low,Hospital Area,2024-04-27,False,
+COMP_000925,Drainage chamber damaged at Hospital Area needs repair,drainage,Drainage Department,Critical,Hospital Area,2024-01-26,True,urban_images/drainage/drainage_009.jpg
+COMP_000212,Overflowing garbage bins at Commercial Complex causing health issues,garbage,Solid Waste Management Department,High,Commercial Complex,2024-06-14,True,urban_images/garbage/garbage_003.jpg
+COMP_000311,Drainage blocked at School Zone causing water logging,drainage,Drainage Department,High,School Zone,2024-06-20,True,urban_images/drainage/drainage_003.jpg
+COMP_000073,Water leakage from main pipeline at Residential Area,water,Water Supply Department,Medium,Residential Area,2024-06-18,True,urban_images/water/water_002.jpg
+COMP_000326,Drainage blocked at Bus Stand causing water logging,drainage,Drainage Department,Critical,Bus Stand,2024-04-08,True,urban_images/drainage/drainage_006.jpg
+COMP_000938,No water facility in public toilet at School Zone,sanitation,Health and Sanitation Department,High,School Zone,2024-05-12,False,
+COMP_000801,Overflowing sewage at Hospital Area needs immediate cleaning,sanitation,Health and Sanitation Department,Low,Hospital Area,2024-12-11,False,
+COMP_000695,Waste accumulation near Bus Stand needs immediate attention,garbage,Solid Waste Management Department,Critical,Bus Stand,2024-06-19,True,urban_images/garbage/garbage_010.jpg
+COMP_000305,Drainage blocked at Commercial Complex causing water logging,drainage,Drainage Department,High,Commercial Complex,2024-12-03,True,urban_images/drainage/drainage_001.jpg
+COMP_000800,Low water pressure in Bus Stand for past 2 days,water,Water Supply Department,High,Bus Stand,2024-04-26,False,
+COMP_000870,Street light pole damaged at Commercial Complex needs replacement,streetlights,Electrical Department,Low,Commercial Complex,2024-08-20,False,
+COMP_000235,Road surface eroded at Bus Stand due to rain,roads,Public Works Department,High,Bus Stand,2024-11-19,True,urban_images/roads/roads_001.jpg
+COMP_000602,Waste accumulation near Main Market needs immediate attention,garbage,Solid Waste Management Department,Low,Main Market,2024-05-01,False,
+COMP_000720,Large pothole on State Highway 12 near School Zone causing accidents,roads,Public Works Department,Critical,School Zone,2024-01-14,True,urban_images/roads/roads_002.jpg
+COMP_000740,Overflowing sewage at Park needs immediate cleaning,sanitation,Health and Sanitation Department,High,Park,2024-06-15,False,
+COMP_000810,Street light not working at Railway Station for 12 days,streetlights,Electrical Department,Critical,Railway Station,2024-08-23,False,
+COMP_000383,Water leakage from main pipeline at City Center,water,Water Supply Department,Critical,City Center,2024-12-24,True,urban_images/water/water_001.jpg
+COMP_000982,Contaminated water supply in City Center area,water,Water Supply Department,Critical,City Center,2024-02-03,True,urban_images/water/water_006.jpg
+COMP_000356,Street cleaning required at Residential Area due to garbage pile-up,garbage,Solid Waste Management Department,High,Residential Area,2024-07-23,True,urban_images/garbage/garbage_007.jpg
+COMP_000307,New street light required at School Zone due to darkness,streetlights,Electrical Department,High,School Zone,2024-07-02,True,urban_images/streetlights/streetlights_006.jpg
+COMP_000799,Overflowing drain near School Zone spreading bad smell,drainage,Drainage Department,Low,School Zone,2024-03-13,False,
+COMP_000557,No water facility in public toilet at Hospital Area,sanitation,Health and Sanitation Department,Critical,Hospital Area,2024-09-24,True,urban_images/sanitation/sanitation_007.jpg
+COMP_000675,No water facility in public toilet at Hospital Area,sanitation,Health and Sanitation Department,Critical,Hospital Area,2024-09-14,True,urban_images/sanitation/sanitation_005.jpg
+COMP_000320,Drainage chamber damaged at Hospital Area needs repair,drainage,Drainage Department,Low,Hospital Area,2024-03-26,True,urban_images/drainage/drainage_006.jpg
+COMP_000672,Water leakage from main pipeline at Commercial Complex,water,Water Supply Department,Critical,Commercial Complex,2024-12-07,False,
+COMP_000649,Street light pole damaged at Hospital Area needs replacement,streetlights,Electrical Department,Medium,Hospital Area,2024-01-27,True,urban_images/streetlights/streetlights_003.jpg
+COMP_000699,Overflowing drain near Residential Area spreading bad smell,drainage,Drainage Department,Medium,Residential Area,2024-11-02,False,
+COMP_000202,Street light pole damaged at Hospital Area needs replacement,streetlights,Electrical Department,Low,Hospital Area,2024-04-02,True,urban_images/streetlights/streetlights_005.jpg
+COMP_000576,Road completely damaged at City Center needs urgent repair,roads,Public Works Department,Medium,City Center,2024-11-12,True,urban_images/roads/roads_010.jpg
+COMP_000283,Street cleaning required at Government Office due to garbage pile-up,garbage,Solid Waste Management Department,High,Government Office,2024-02-27,True,urban_images/garbage/garbage_005.jpg
+COMP_000020,Unmarked speed breaker on Hospital Road near Main Market,roads,Public Works Department,Critical,Main Market,2024-01-05,True,urban_images/roads/roads_009.jpg
+COMP_000540,New street light required at Park due to darkness,streetlights,Electrical Department,Low,Park,2024-09-27,False,
+COMP_000142,Multiple potholes on NH-48 between Park,roads,Public Works Department,Low,Park,2024-02-20,True,urban_images/roads/roads_010.jpg
+COMP_000559,Water leakage from main pipeline at School Zone,water,Water Supply Department,High,School Zone,2024-02-26,False,
+COMP_000861,Large pothole on College Road near Hospital Area causing accidents,roads,Public Works Department,Low,Hospital Area,2024-08-03,True,urban_images/roads/roads_009.jpg
+COMP_000225,Contaminated water supply in Main Market area,water,Water Supply Department,Low,Main Market,2024-03-20,False,
+COMP_000815,Street cleaning required at Bus Stand due to garbage pile-up,garbage,Solid Waste Management Department,Low,Bus Stand,2024-12-16,True,urban_images/garbage/garbage_005.jpg
+COMP_000601,Flickering street light at City Center causing disturbance,streetlights,Electrical Department,Critical,City Center,2024-03-05,False,
+COMP_000782,Sanitation workers not attending to School Zone area,sanitation,Health and Sanitation Department,High,School Zone,2024-10-17,True,urban_images/sanitation/sanitation_010.jpg
+COMP_000694,Overflowing garbage bins at Main Market causing health issues,garbage,Solid Waste Management Department,Critical,Main Market,2024-10-13,True,urban_images/garbage/garbage_004.jpg
+COMP_000888,Overflowing sewage at City Center needs immediate cleaning,sanitation,Health and Sanitation Department,Critical,City Center,2024-03-10,False,
+COMP_000931,Overflowing garbage bins at Residential Area causing health issues,garbage,Solid Waste Management Department,Low,Residential Area,2024-01-20,True,urban_images/garbage/garbage_003.jpg
+COMP_000755,Large pothole on Station Road near Commercial Complex causing accidents,roads,Public Works Department,High,Commercial Complex,2024-03-12,True,urban_images/roads/roads_009.jpg
+COMP_000859,Waste accumulation near Residential Area needs immediate attention,garbage,Solid Waste Management Department,High,Residential Area,2024-04-08,False,
+COMP_000553,Flickering street light at Hospital Area causing disturbance,streetlights,Electrical Department,Medium,Hospital Area,2024-09-18,False,

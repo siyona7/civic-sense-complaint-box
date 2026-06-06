@@ -1,0 +1,25 @@
+{
+  "categories": [
+    "garbage",
+    "roads",
+    "water",
+    "drainage",
+    "streetlights",
+    "sanitation"
+  ],
+  "total_images": 0,
+  "description": "Urban issue images for multimodal complaint classification",
+  "image_sources": [
+    "Public domain urban infrastructure images",
+    "Government civic issue databases",
+    "Synthetic data generation for training"
+  ],
+  "download_instructions": {
+    "note": "For demonstration, we'll use placeholder images. In production, download from:",
+    "sources": [
+      "https://github.com/urban-issues-dataset",
+      "Kaggle urban infrastructure datasets",
+      "Government open data portals"
+    ]
+  }
+}
