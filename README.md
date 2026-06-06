@@ -1,12 +1,12 @@
-# 🚀 Multimodal Civic Complaint Intelligence System
+#  Multimodal Civic Complaint Intelligence System
 
-## 📋 **Portfolio Project Showcase**
+##  **Portfolio Project Showcase**
 
 > **Full-Stack AI/ML Engineer Project** | **2-3 Weeks Development** | **Production-Ready**
 
 ---
 
-## 🎯 **Project Overview**
+##  **Project Overview**
 
 A sophisticated civic complaint management system that automatically classifies citizen complaints using **multimodal AI** (text + image analysis) and generates professional PDF reports with embedded images. This project demonstrates end-to-end development skills from data preprocessing to production deployment.
 
@@ -20,7 +20,7 @@ A sophisticated civic complaint management system that automatically classifies 
 
 ---
 
-## 🏗️ **Technical Architecture**
+##  **Technical Architecture**
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
@@ -28,7 +28,7 @@ A sophisticated civic complaint management system that automatically classifies 
 │   React.js      │◄──►│   FastAPI       │◄──►│   Scikit-learn  │
 │                 │    │                 │    │                 │
 │ • Complaint     │    │ • REST APIs     │    │ • Text Analysis │
-│   Dashboard     │    │ • File Upload   │    │ • Image Processing│
+│   Dashboard     │    │ • File Upload   │    │ • ImageProcessing│
 │ • PDF Download  │    │ • PDF Generation│    │ • Multimodal    │
 │ • Real-time     │    │ • Classification│    │   Classification│
 └─────────────────┘    └─────────────────┘    └─────────────────┘
@@ -36,7 +36,7 @@ A sophisticated civic complaint management system that automatically classifies 
 
 ---
 
-## 💻 **Technology Stack**
+##  **Technology Stack**
 
 ### **Frontend Technologies**
 - **React.js** - Modern component-based UI framework
@@ -65,7 +65,7 @@ A sophisticated civic complaint management system that automatically classifies 
 
 ---
 
-## 🤖 **AI/ML Implementation**
+##  **AI/ML Implementation**
 
 ### **1. Multimodal Classification Pipeline**
 
@@ -426,7 +426,7 @@ const ComplaintList = () => {
 
 ---
 
-## 🚀 **Getting Started**
+##  **Getting Started**
 
 ### **Prerequisites**
 - Python 3.8+
@@ -469,7 +469,7 @@ python PORTFOLIO_DEMO.py
 
 ---
 
-## 🎯 **Portfolio Demonstration**
+##  **Portfolio Demonstration**
 
 ### **Run Complete Demo**
 ```bash
@@ -595,7 +595,7 @@ This project demonstrates comprehensive full-stack development skills with advan
 
 ## 📄 **License**
 
-This project is for portfolio demonstration purposes. © [Your Name] 2024
+This project is for portfolio demonstration purposes. © [siyona7] 2024
 
 ---
 
